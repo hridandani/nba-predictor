@@ -1,0 +1,14 @@
+{
+  "name": "nba-game-predictor-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "train": "node train-model.js",
+    "train:full": ".venv-ml/bin/python -m backend.train_full_ml",
+    "backtest": ".venv-ml/bin/python -m backend.backtest_model",
+    "sync:data": ".venv-ml/bin/python -m backend.sync_data_and_train",
+    "sync:injuries": ".venv-ml/bin/python -m backend.sync_balldontlie_injuries"
+  }
+}
